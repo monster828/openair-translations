@@ -90,7 +90,7 @@
     "locationType": "backyard",
     "isIndoor": false,
     "durationMinutes": 25,
-    "description": "找出5种或更多种鸟类",
+    "description": "找出5种或更多种鸟类。",
     "steps": [
       "到户外去",
       "找到5只或以上的鸟",
@@ -168,7 +168,7 @@
     "locationType": "urban",
     "isIndoor": false,
     "durationMinutes": 30,
-    "description": "和朋友们一起打匹克球",
+    "description": "和朋友一起打匹克球",
     "steps": [
       "寻找附近的匹克球场地。",
       "务必查看球场的可用情况。",
@@ -271,7 +271,7 @@
     "description": "在露台上放松身心，听听音乐或播客。",
     "steps": [
       "在露台上找个舒服的椅子坐下。",
-      "播放一份精彩的歌单或专辑。",
+      "播放一些好听的歌单或专辑。",
       "放松身心，别看屏幕。"
     ],
     "isPremium": false,
@@ -526,7 +526,7 @@
     "description": "观察并记录你周围的自然环境。",
     "steps": [
       "带上笔记本和笔。",
-      "花15分钟或更长时间到户外，记录下你所看到的景象。"
+      "花15分钟或更长时间到户外，记录你所看到的景象。"
     ],
     "isPremium": true,
     "Date Added": "2026-09-27T05:00:00.000Z"
@@ -561,7 +561,7 @@
     "locationType": "backyard",
     "isIndoor": false,
     "durationMinutes": 15,
-    "description": "短暂外出走走，清空思绪，记录下你的想法。",
+    "description": "抽出一点时间到户外走走，清空思绪，并记录下你的想法。",
     "steps": [
       "带上笔记本和你最喜欢的笔。",
       "走到户外，找个安静舒适的地方。",
@@ -752,7 +752,7 @@
     "durationMinutes": 45,
     "description": "参观当地植物园或植物收藏馆。",
     "steps": [
-      "去附近的植物园或公园参观，那里植物种类繁多。",
+      "去附近植物园或公园参观，那里植物种类繁多。",
       "观察不同的花卉、树木和本地植物。",
       "记下你最喜欢的植物品种。"
     ],
@@ -761,7 +761,7 @@
   },
   {
     "id": 39,
-    "title": "观赏鱼",
+    "title": "观鱼",
     "category": "nature",
     "audiences": [
       "solo",
@@ -790,7 +790,7 @@
     "locationType": "backyard",
     "isIndoor": false,
     "durationMinutes": 15,
-    "description": "设置或补充喂鸟器，观察前来觅食的鸟儿。",
+    "description": "设置或补充喂鸟器，并观察前来觅食的鸟儿。",
     "steps": [
       "检查一下户外喂鸟器，并添加新鲜的鸟食。",
       "清理喂鸟区域，保持鸟类健康。",
@@ -815,7 +815,7 @@
     "steps": [
       "选择一条风景优美的自然小径或林间步道。",
       "以轻松的步伐漫步。",
-      "沿途观察树木、植物和野生动物。"
+      "观察沿途的树木、植物和野生动物。"
     ],
     "isPremium": false,
     "Date Added": "2026-11-01T05:00:00.000Z"
@@ -834,7 +834,7 @@
     "description": "静静地观察当地野生动物在其自然栖息地中的生活。",
     "steps": [
       "在公园或自然保护区找一个安静的观察点。",
-      "静静地坐着或站着，不要打扰它们的栖息地。",
+      "静静地坐着或站着，不要打扰到这里的生物。",
       "留意松鼠、兔子、鹿或其他林地动物。"
     ],
     "isPremium": true,
@@ -893,7 +893,7 @@
     "locationType": "urban",
     "isIndoor": false,
     "durationMinutes": 60,
-    "description": "参观和游览户外历史古迹或地标。",
+    "description": "参观户外历史古迹或地标。",
     "steps": [
       "研究一下你所在地区的户外历史地标或遗址。",
       "前往该地点，漫步其中。",
