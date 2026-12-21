@@ -129,7 +129,7 @@
     "locationType": "nature",
     "isIndoor": false,
     "durationMinutes": 45,
-    "description": "Doğa yürüyüşünü, yerel kuş türlerini gözlemleme ve dinleme aktivitesiyle birleştirin.",
+    "description": "Doğa yürüyüşünü, yerel kuş türlerini gözlemleme ve dinleme ile birleştirin.",
     "steps": [
       "Yerel bir orman patikası seçin.",
       "Sessizce yürüyün ve kuş seslerini dinleyin.",
@@ -801,7 +801,7 @@
   },
   {
     "id": 41,
-    "title": "Doğa Yürüyüşleri",
+    "title": "Doğa Yürüyüşü",
     "category": "nature",
     "audiences": [
       "solo",
@@ -933,7 +933,7 @@
     "durationMinutes": 45,
     "description": "Eğlenceli bir açık hava hazine avı düzenleyin veya buna katılın.",
     "steps": [
-      "Bahçede veya parkta gizlenmiş ipuçlarından oluşan bir set oluşturun veya bu ipuçlarını takip edin.",
+      "Bahçede veya parkta gizlenmiş bir dizi ipucu oluşturun veya takip edin.",
       "Takımlar oluşturun veya bireysel olarak avlanın.",
       "Son ödülü ortaya çıkarmak için her ipucunu takip edin."
     ],
