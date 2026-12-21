@@ -253,9 +253,7 @@
     "durationMinutes": 15,
     "description": "Entspannen Sie sich auf Ihrer Terrasse und hören Sie Musik oder einen Podcast.",
     "steps": [
-      "Mach es dir auf deiner Terrasse gemütlich.",
-      "Leg eine tolle Playlist oder ein Album auf.",
-      "Lehn dich zurück und entspann dich, ohne auf einen Bildschirm zu schauen."
+      "Mach es dir auf deiner Terrasse gemütlich. Leg eine tolle Playlist oder ein Album auf. Lehn dich zurück und entspann dich, ohne auf einen Bildschirm zu schauen."
     ],
     "isPremium": false,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -416,7 +414,7 @@
     "durationMinutes": 15,
     "description": "Machen Sie einen erfrischenden Spaziergang durch Ihre Nachbarschaft, um den Kopf frei zu bekommen.",
     "steps": [
-      "Ziehen Sie bequeme Wanderschuhe an. Gehen Sie nach draußen und suchen Sie sich eine Strecke aus, die Sie schon länger nicht mehr gegangen sind. Gehen Sie in gleichmäßigem Tempo und lassen Sie Ihr Handy in der Tasche."
+      "Ziehen Sie bequeme Wanderschuhe an. Gehen Sie nach draußen und wählen Sie eine Strecke, die Sie in letzter Zeit nicht gegangen sind. Gehen Sie in gleichmäßigem Tempo und lassen Sie Ihr Handy in der Tasche."
     ],
     "isPremium": false,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -576,9 +574,9 @@
     "locationType": "backyard",
     "isIndoor": false,
     "durationMinutes": 60,
-    "description": "Gestalte im Freien deinen eigenen Miniatur-Feengarten aus natürlichen Materialien.",
+    "description": "Gestalte deinen eigenen Miniatur-Feengarten aus natürlichen Materialien im Freien.",
     "steps": [
-      "Wähle einen geschützten Platz im Freien für deinen Feengarten. Sammle kleine Pflanzen, Wildblumen oder Moos. Sammle kleine Stöcke, Zweige und Kieselsteine ​​in der Nähe. Baue aus den gesammelten Stöcken ein kleines Häuschen. Lege mit den Kieselsteinen Miniaturwege an."
+      "Wähle einen geschützten Platz im Freien für deinen Feengarten. Sammle kleine Pflanzen, Wildblumen oder Moos. Sammle kleine Stöcke, Zweige und Kieselsteine ​​in der Nähe. Baue aus den gesammelten Stöcken ein kleines Häuschen. Lege aus den Kieselsteinen Miniaturwege an."
     ],
     "isPremium": true,
     "Date Added": "2026-10-13T05:00:00.000Z"
@@ -668,7 +666,7 @@
     "locationType": "nature",
     "isIndoor": false,
     "durationMinutes": 20,
-    "description": "Lehn dich zurück und beobachte, wie die Wolken über den Himmel ziehen.",
+    "description": "Lehnen Sie sich zurück und beobachten Sie, wie die Wolken über den Himmel ziehen.",
     "steps": [
       "Breite eine Decke auf der Wiese aus. Leg dich hin und schau in den Himmel. Beobachte die sich verändernden Wolkenformen, Schatten und Strukturen."
     ],
@@ -732,7 +730,7 @@
   },
   {
     "id": 41,
-    "title": "Naturwanderungen",
+    "title": "Naturspaziergang",
     "category": "nature",
     "audiences": [
       "solo",
@@ -821,9 +819,7 @@
     "durationMinutes": 60,
     "description": "Besuchen und besichtigen Sie ein historisches Denkmal oder eine Sehenswürdigkeit im Freien.",
     "steps": [
-      "Recherchieren Sie eine historische Sehenswürdigkeit oder Stätte im Freien in Ihrer Nähe.",
-      "Besuchen Sie den Ort und erkunden Sie das Gelände.",
-      "Lesen Sie die Informationstafeln, um mehr über die Geschichte des Ortes zu erfahren."
+      "Recherchieren Sie eine historische Sehenswürdigkeit oder Stätte im Freien in Ihrer Nähe. Besuchen Sie den Ort und erkunden Sie das Gelände. Lesen Sie die Informationstafeln, um mehr über die Geschichte des Ortes zu erfahren."
     ],
     "isPremium": true,
     "Date Added": "2026-11-01T05:00:00.000Z"
@@ -840,7 +836,7 @@
     "durationMinutes": 30,
     "description": "Spielen Sie Rasenspiele im Freien wie Cornhole, Boccia oder Frisbee.",
     "steps": [
-      "Organisieren Sie Gartenspiele wie Cornhole, Krocket oder Boccia im Garten. Laden Sie Freunde oder Familie ein. Spielen Sie ein Freundschaftsspiel oder eine Runde Spiele im Freien."
+      "Richten Sie im Garten Spiele wie Cornhole, Krocket oder Boccia ein. Laden Sie Freunde oder Familie ein. Spielen Sie ein Freundschaftsspiel oder eine Runde Spiele im Freien."
     ],
     "isPremium": false,
     "Date Added": "2026-11-01T05:00:00.000Z"
@@ -857,9 +853,7 @@
     "durationMinutes": 45,
     "description": "Organisiere eine lustige Schatzsuche im Freien oder nimm daran teil.",
     "steps": [
-      "Erstelle oder folge den Hinweisen, die im Garten oder Park versteckt sind.",
-      "Bildet Teams oder sucht alleine.",
-      "Folge jedem Hinweis, um den Hauptpreis zu finden."
+      "Erstelle oder folge den Hinweisen, die im Garten oder Park versteckt sind. Bildet Teams oder sucht alleine. Folgt jedem Hinweis, um den Hauptpreis zu finden."
     ],
     "isPremium": true,
     "Date Added": "2026-11-01T05:00:00.000Z"
