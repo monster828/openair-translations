@@ -34,7 +34,7 @@
     "steps": [
       "Keluarlah sebelum matahari benar-benar terbenam.",
       "Temukan tempat yang nyaman untuk menyaksikan matahari terbenam.",
-      "Lihatlah semua warna yang berbeda yang ada saat matahari terbenam."
+      "Lihatlah semua warna yang berbeda saat matahari terbenam."
     ],
     "isPremium": false,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -72,8 +72,8 @@
     "durationMinutes": 15,
     "description": "Temukan 5 jenis serangga atau lebih di luar ruangan.",
     "steps": [
-      "Keluarlah dan cari serangga",
-      "Temukan 5 jenis serangga atau lebih"
+      "Keluarlah dan cari serangga.",
+      "Temukan 5 jenis serangga atau lebih."
     ],
     "isPremium": true,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -333,7 +333,7 @@
     "steps": [
       "Siapkan makan siang piknik cepat seperti sandwich dan buah-buahan.",
       "Pergilah ke taman atau ruang hijau terdekat.",
-      "Gelar selimut dan nikmati makananmu."
+      "Gelar selimut dan nikmati makanan Anda."
     ],
     "isPremium": true,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -469,7 +469,7 @@
     "description": "Bersihkan dan semprot teras Anda dengan cepat.",
     "steps": [
       "Segera singkirkan semua barang di teras.",
-      "Pisahkan barang-barang yang tidak boleh basah.",
+      "Pisahkan barang-barang yang tidak boleh terkena air.",
       "Semprotkan air ke teras dan bersihkan dari kotoran."
     ],
     "isPremium": "",
@@ -541,7 +541,7 @@
     "locationType": "neighborhood",
     "isIndoor": false,
     "durationMinutes": 15,
-    "description": "Renungkan sambil berjalan-jalan di sekitar lingkungan Anda.",
+    "description": "Renungkanlah sambil berjalan-jalan di sekitar lingkungan Anda.",
     "steps": [
       "Tentukan rute Anda.",
       "Kenakan sepatu berjalan yang nyaman.",
@@ -632,7 +632,7 @@
       "Kumpulkan tanaman kecil, bunga liar, atau lumut.",
       "Kumpulkan ranting kecil, dahan, dan kerikil di dekatnya.",
       "Bangun struktur rumah kecil menggunakan ranting yang telah Anda kumpulkan.",
-      "Susun jalur batu miniatur menggunakan kerikil Anda."
+      "Susun jalur batu mini menggunakan kerikil Anda."
     ],
     "isPremium": true,
     "Date Added": "2026-10-13T05:00:00.000Z"
