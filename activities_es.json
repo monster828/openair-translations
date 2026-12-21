@@ -426,7 +426,7 @@
     "locationType": "nature",
     "isIndoor": false,
     "durationMinutes": 60,
-    "description": "Prepara un pequeño lienzo o papel y pinta algo que veas al aire libre.",
+    "description": "Prepara un pequeño lienzo o papel y pinta un cuadro de algo que esté al aire libre.",
     "steps": [
       "Reúne tus materiales de pintura.",
       "Busca un lugar inspirador al aire libre.",
@@ -466,7 +466,7 @@
     "locationType": "backyard",
     "isIndoor": false,
     "durationMinutes": 30,
-    "description": "Limpia y rocía rápidamente tu patio.",
+    "description": "Limpie y rocíe rápidamente su patio.",
     "steps": [
       "Guarda rápidamente cualquier objeto que haya en el patio.",
       "Aparta todo lo que no deba mojarse.",
@@ -606,7 +606,7 @@
     "durationMinutes": 20,
     "description": "Encuentra criaturas vivas, cuerpos de agua y señales sutiles de crecimiento.",
     "steps": [
-      "Observa algún habitante local (insecto, ave o animal pequeño).",
+      "Identifica un habitante local (insecto, ave o animal pequeño).",
       "Encuentra una señal de crecimiento (cápsula de semillas, hongo o brote verde).",
       "Observa un objeto o criatura voladora (avión, abeja o mariposa).",
       "Localiza una fuente de agua natural o artificial."
@@ -801,7 +801,7 @@
   },
   {
     "id": 41,
-    "title": "Paseos por la naturaleza",
+    "title": "Paseo por la naturaleza",
     "category": "nature",
     "audiences": [
       "solo",
@@ -835,7 +835,7 @@
     "steps": [
       "Busca un lugar tranquilo para observar en un parque o reserva natural.",
       "Siéntate o quédate de pie en silencio, sin perturbar el hábitat.",
-      "Observa con atención para ver ardillas, conejos, ciervos u otros animales del bosque."
+      "Observa si hay ardillas, conejos, ciervos u otros animales del bosque."
     ],
     "isPremium": true,
     "Date Added": "2026-11-01T05:00:00.000Z"
