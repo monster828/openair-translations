@@ -12,7 +12,7 @@
     "durationMinutes": 15,
     "description": "Saia de casa cedo, antes do sol nascer completamente. Observe o nascer do sol.",
     "steps": [
-      "Saia de casa cedo, antes do sol nascer.",
+      "Saia cedo, antes do sol nascer.",
       "Encontre um lugar confortável de onde você possa ver o sol.",
       "Observe o nascer do sol sem olhar diretamente para ele."
     ],
@@ -34,7 +34,7 @@
     "steps": [
       "Saia antes que o sol se ponha completamente.",
       "Encontre um lugar confortável para assistir ao pôr do sol.",
-      "Aprecie todas as diferentes cores que aparecem durante o pôr do sol."
+      "Aprecie todas as cores diferentes que aparecem durante o pôr do sol."
     ],
     "isPremium": false,
     "Date Added": "2026-09-03T05:00:00.000Z"
@@ -129,7 +129,7 @@
     "locationType": "nature",
     "isIndoor": false,
     "durationMinutes": 45,
-    "description": "Combine uma caminhada na natureza com a observação e a escuta atenta das espécies de aves locais.",
+    "description": "Combine uma caminhada na natureza com a observação e o acompanhamento da identificação de espécies de aves locais.",
     "steps": [
       "Escolha uma trilha na mata local.",
       "Caminhe em silêncio e ouça o canto dos pássaros.",
@@ -309,7 +309,7 @@
     "locationType": "urban",
     "isIndoor": false,
     "durationMinutes": 30,
-    "description": "Vá até um parque próximo para fazer um treino rápido com o peso do próprio corpo.",
+    "description": "Vá até um parque próximo para fazer um treino rápido com o peso do corpo.",
     "steps": [
       "Encontre uma área gramada aberta ou um banco de parque.",
       "Complete um circuito de flexões, agachamentos e afundos.",
@@ -801,7 +801,7 @@
   },
   {
     "id": 41,
-    "title": "Passeios na Natureza",
+    "title": "Caminhada na Natureza",
     "category": "nature",
     "audiences": [
       "solo",
@@ -815,7 +815,7 @@
     "steps": [
       "Escolha uma trilha natural com belas paisagens ou um caminho na mata.",
       "Caminhe em um ritmo tranquilo e relaxado.",
-      "Observe as árvores, plantas e animais selvagens ao longo da trilha."
+      "Observe as árvores, as plantas e a vida selvagem ao longo da trilha."
     ],
     "isPremium": false,
     "Date Added": "2026-11-01T05:00:00.000Z"
@@ -833,9 +833,9 @@
     "durationMinutes": 30,
     "description": "Observe silenciosamente a vida selvagem local em seu habitat natural.",
     "steps": [
-      "Encontre um local tranquilo para observar a vida selvagem em um parque ou reserva natural.",
+      "Encontre um local tranquilo para observação em um parque ou reserva natural.",
       "Sente-se ou fique em pé em silêncio, sem perturbar o habitat.",
-      "Procure por esquilos, coelhos, veados ou outros animais da floresta."
+      "Observe se há esquilos, coelhos, veados ou outros animais da floresta."
     ],
     "isPremium": true,
     "Date Added": "2026-11-01T05:00:00.000Z"
@@ -895,7 +895,7 @@
     "durationMinutes": 60,
     "description": "Visite e explore um monumento ou ponto turístico histórico ao ar livre.",
     "steps": [
-      "Pesquise um marco ou sítio histórico ao ar livre na sua região.",
+      "Pesquise um ponto turístico ou local histórico ao ar livre na sua região.",
       "Viaje até o local e explore o terreno.",
       "Leia as placas informativas para aprender sobre a história do local."
     ],
