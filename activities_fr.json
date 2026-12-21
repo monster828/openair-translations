@@ -309,7 +309,7 @@
     "locationType": "urban",
     "isIndoor": false,
     "durationMinutes": 30,
-    "description": "Rendez-vous dans un parc voisin pour une séance d'entraînement rapide au poids du corps.",
+    "description": "Rendez-vous dans un parc à proximité pour une séance d'entraînement rapide au poids du corps.",
     "steps": [
       "Trouvez un espace vert dégagé ou un banc dans un parc.",
       "Faites un circuit de pompes, de squats et de fentes.",
@@ -564,7 +564,7 @@
     "description": "Faites une courte pause en plein air pour vous vider la tête et noter vos pensées.",
     "steps": [
       "Prenez un carnet et votre stylo préféré.",
-      "Allez à l'extérieur, dans un endroit calme et confortable.",
+      "Trouvez un endroit calme et confortable à l'extérieur.",
       "Pendant 15 minutes, écrivez librement : notez vos pensées, le déroulement de votre journée ou ce que vous observez autour de vous."
     ],
     "isPremium": false,
@@ -608,7 +608,7 @@
     "steps": [
       "Repérez un habitant du coin (insecte, oiseau ou petit animal).",
       "Trouvez un signe de croissance (gousse, champignon ou jeune pousse).",
-      "Observez un objet ou un animal volant (avion, abeille ou papillon).",
+      "Observez un objet ou une créature volante (avion, abeille ou papillon).",
       "Repérez un point d'eau, naturel ou artificiel."
     ],
     "isPremium": true,
@@ -631,7 +631,7 @@
       "Choisissez un emplacement extérieur abrité pour votre jardin féerique.",
       "Rassemblez de petites plantes, des fleurs sauvages ou des touffes de mousse.",
       "Ramassez des brindilles, des petites branches et des cailloux à proximité.",
-      "Construisez une minuscule maison avec les brindilles ramassées.",
+      "Construisez une minuscule maison avec les branches ramassées.",
       "Aménagez des allées miniatures en utilisant les cailloux."
     ],
     "isPremium": true,
@@ -750,7 +750,7 @@
     "locationType": "nature",
     "isIndoor": false,
     "durationMinutes": 45,
-    "description": "Explorez un jardin botanique ou une collection de plantes de votre région.",
+    "description": "Explorez un jardin botanique local ou une collection de plantes.",
     "steps": [
       "Visitez un jardin botanique ou un parc à proximité présentant une flore diversifiée.",
       "Observez différentes fleurs, arbres et plantes indigènes.",
@@ -801,7 +801,7 @@
   },
   {
     "id": 41,
-    "title": "Promenades en pleine nature",
+    "title": "Promenade en nature",
     "category": "nature",
     "audiences": [
       "solo",
