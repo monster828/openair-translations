@@ -121,7 +121,6 @@
   "cat_chill": "Aktiv",
   "cat_curious": "Kühlen",
   "cat_productive": "Neugierig",
-  "loc_home": "Produktiv",
   "loc_nature": "Natur",
   "loc_backyard": "Hinterhof",
   "loc_neighborhood": "Nachbarschaft",
@@ -135,5 +134,17 @@
   "Notification_Title_1": "Die frische Luft ruft",
   "Notification_Title_2": "Raus in die Natur!",
   "Notification_Title_3": "Bereit, Gras zu berühren?",
-  "Notification_Description_1": "Gönnen Sie sich heute eine kurze Auszeit und genießen Sie die frische Luft."
+  "Notification_Description_1": "Gönnen Sie sich heute eine kurze Auszeit und genießen Sie die frische Luft.",
+  "Hours": "Std",
+  "Hour": "Stunde",
+  "Minutes": "Minuten",
+  "“In every walk with nature one receives far more than he seeks.” — John Muir": "„Bei jedem Spaziergang in der Natur erhält man weit mehr, als man sucht.“ – John Muir",
+  "“Adopt the pace of nature: her secret is patience.” — Ralph Waldo Emerson": "„Nimm dir das Tempo der Natur zum Vorbild: Ihr Geheimnis ist Geduld.“ – Ralph Waldo Emerson",
+  "“Look deep into nature, and then you will understand everything better.” — Albert Einstein": "„Schau tief in die Natur hinein, und du wirst alles besser verstehen.“ – Albert Einstein",
+  "“Even 15 minutes under the open sky resets a busy mind.”": "„Schon 15 Minuten unter freiem Himmel können einen unruhigen Geist zur Ruhe bringen.“",
+  "Random Discovery": "Zufällige Entdeckung",
+  "Discover a Random Activity": "Entdecke eine zufällige Aktivität",
+  "Would you like a friendly daily reminder to step outside and explore?": "Hätten Sie gerne eine freundliche, tägliche Erinnerung daran, nach draußen zu gehen und die Welt zu entdecken?",
+  "Get Outside Daily?": "Täglich an die frische Luft gehen?",
+  "Allow": "Erlauben"
 }
