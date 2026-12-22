@@ -187,5 +187,10 @@
   "Import Data Backup": "导入数据备份",
   "Restore from a JSON backup file": "从 JSON 备份文件恢复",
   "Send Feedback / Report Bug": "发送反馈/报告错误",
-  "Get in touch or report an issue": "联系我们或报告问题"
+  "Get in touch or report an issue": "联系我们或报告问题",
+  "No outdoor activity recorded on this day.": "当日未记录到户外活动。",
+  "Activities Completed": "已完成的活动",
+  "Outdoor Activity": "户外活动",
+  "Memories Logged": "已记录的记忆",
+  "Planned Adventures:": "计划好的冒险："
 }
