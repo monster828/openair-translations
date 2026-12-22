@@ -192,5 +192,11 @@
   "Activities Completed": "已完成的活动",
   "Outdoor Activity": "户外活动",
   "Memories Logged": "已记录的记忆",
-  "Planned Adventures:": "计划好的冒险："
+  "Planned Adventures:": "计划好的冒险：",
+  "Start Timer": "启动计时器",
+  "Plan for Later": "稍后计划",
+  "Today": "今天",
+  "Update Daily Goal": "每日目标更新",
+  "How many minutes would you like to spend outside daily?": "你每天想花多少分钟在户外？",
+  "This will add to your current memories, completed activities, favorites, and goals on this device.": "这将添加到您当前设备上的回忆、已完成的活动、收藏夹和目标中。"
 }
