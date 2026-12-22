@@ -187,5 +187,10 @@
   "Import Data Backup": "استيراد بيانات النسخ الاحتياطي",
   "Restore from a JSON backup file": "استعادة من ملف نسخ احتياطي بصيغة JSON",
   "Send Feedback / Report Bug": "إرسال ملاحظات / الإبلاغ عن خطأ",
-  "Get in touch or report an issue": "تواصل معنا أو أبلغ عن مشكلة"
+  "Get in touch or report an issue": "تواصل معنا أو أبلغ عن مشكلة",
+  "No outdoor activity recorded on this day.": "لم يتم تسجيل أي نشاط خارجي في هذا اليوم.",
+  "Activities Completed": "الأنشطة المنجزة",
+  "Outdoor Activity": "نشاط خارجي",
+  "Memories Logged": "ذكريات مسجلة",
+  "Planned Adventures:": "المغامرات المخطط لها:"
 }
