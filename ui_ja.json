@@ -192,5 +192,11 @@
   "Activities Completed": "完了したアクティビティ",
   "Outdoor Activity": "アウトドアアクティビティ",
   "Memories Logged": "記録された思い出",
-  "Planned Adventures:": "計画された冒険："
+  "Planned Adventures:": "計画された冒険：",
+  "Start Timer": "タイマーを開始",
+  "Plan for Later": "後で計画する",
+  "Today": "今日",
+  "Update Daily Goal": "毎日の目標を更新する",
+  "How many minutes would you like to spend outside daily?": "毎日何分間、屋外で過ごしたいですか？",
+  "This will add to your current memories, completed activities, favorites, and goals on this device.": "これにより、このデバイス上の既存の思い出、完了したアクティビティ、お気に入り、目標が追加されます。"
 }
