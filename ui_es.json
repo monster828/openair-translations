@@ -192,5 +192,11 @@
   "Activities Completed": "Actividades completadas",
   "Outdoor Activity": "Actividad al aire libre",
   "Memories Logged": "Recuerdos registrados",
-  "Planned Adventures:": "Aventuras planeadas:"
+  "Planned Adventures:": "Aventuras planeadas:",
+  "Start Timer": "Iniciar temporizador",
+  "Plan for Later": "Planifica para más adelante",
+  "Today": "Hoy",
+  "Update Daily Goal": "Actualizar objetivo diario",
+  "How many minutes would you like to spend outside daily?": "¿Cuántos minutos te gustaría pasar al aire libre cada día?",
+  "This will add to your current memories, completed activities, favorites, and goals on this device.": "Esto se añadirá a tus recuerdos actuales, actividades completadas, favoritos y objetivos en este dispositivo."
 }
