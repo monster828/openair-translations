@@ -187,5 +187,10 @@
   "Import Data Backup": "Veri Yedeklemesini İçe Aktar",
   "Restore from a JSON backup file": "JSON yedekleme dosyasından geri yükleme",
   "Send Feedback / Report Bug": "Geri Bildirim Gönder / Hata Bildir",
-  "Get in touch or report an issue": "İletişime geçin veya bir sorun bildirin."
+  "Get in touch or report an issue": "İletişime geçin veya bir sorun bildirin.",
+  "No outdoor activity recorded on this day.": "Bugün herhangi bir açık hava etkinliği kaydedilmedi.",
+  "Activities Completed": "Tamamlanan Aktiviteler",
+  "Outdoor Activity": "Açık Hava Etkinliği",
+  "Memories Logged": "Kaydedilen Anılar",
+  "Planned Adventures:": "Planlanan Maceralar:"
 }
