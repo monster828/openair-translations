@@ -187,5 +187,10 @@
   "Import Data Backup": "Importar copia de seguridad de datos",
   "Restore from a JSON backup file": "Restaurar desde un archivo de copia de seguridad JSON",
   "Send Feedback / Report Bug": "Enviar comentarios / Informar de un error",
-  "Get in touch or report an issue": "Ponte en contacto con nosotros o informa de un problema."
+  "Get in touch or report an issue": "Ponte en contacto con nosotros o informa de un problema.",
+  "No outdoor activity recorded on this day.": "No se registró ninguna actividad al aire libre en este día.",
+  "Activities Completed": "Actividades completadas",
+  "Outdoor Activity": "Actividad al aire libre",
+  "Memories Logged": "Recuerdos registrados",
+  "Planned Adventures:": "Aventuras planeadas:"
 }
