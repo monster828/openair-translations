@@ -187,5 +187,10 @@
   "Import Data Backup": "データバックアップのインポート",
   "Restore from a JSON backup file": "JSONバックアップファイルから復元する",
   "Send Feedback / Report Bug": "フィードバックを送信 / バグを報告",
-  "Get in touch or report an issue": "お問い合わせまたは問題報告はこちら"
+  "Get in touch or report an issue": "お問い合わせまたは問題報告はこちら",
+  "No outdoor activity recorded on this day.": "この日は屋外活動の記録はありませんでした。",
+  "Activities Completed": "完了したアクティビティ",
+  "Outdoor Activity": "アウトドアアクティビティ",
+  "Memories Logged": "記録された思い出",
+  "Planned Adventures:": "計画された冒険："
 }
