@@ -187,5 +187,10 @@
   "Import Data Backup": "Import Data Backup",
   "Restore from a JSON backup file": "Restore from a JSON backup file",
   "Send Feedback / Report Bug": "Send Feedback / Report Bug",
-  "Get in touch or report an issue": "Get in touch or report an issue"
+  "Get in touch or report an issue": "Get in touch or report an issue",
+  "No outdoor activity recorded on this day.": "No outdoor activity recorded on this day.",
+  "Activities Completed": "Activities Completed",
+  "Outdoor Activity": "Outdoor Activity",
+  "Memories Logged": "Memories Logged",
+  "Planned Adventures:": "Planned Adventures:"
 }
