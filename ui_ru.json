@@ -187,5 +187,10 @@
   "Import Data Backup": "Импорт резервных копий данных",
   "Restore from a JSON backup file": "Восстановление из файла резервной копии JSON.",
   "Send Feedback / Report Bug": "Отправить отзыв / Сообщить об ошибке",
-  "Get in touch or report an issue": "Свяжитесь с нами или сообщите о проблеме"
+  "Get in touch or report an issue": "Свяжитесь с нами или сообщите о проблеме",
+  "No outdoor activity recorded on this day.": "В этот день не зафиксировано никакой активности на открытом воздухе.",
+  "Activities Completed": "Выполненные мероприятия",
+  "Outdoor Activity": "Активный отдых на природе",
+  "Memories Logged": "Записанные воспоминания",
+  "Planned Adventures:": "Запланированные приключения:"
 }
